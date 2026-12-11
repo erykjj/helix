@@ -64,7 +64,7 @@ body {
   --hx-primary-4: oklch(from var(--hx-primary) calc(l * 0.7223) calc(c * 0.7434) calc(h + 2.4));
   --hx-primary-5: oklch(from var(--hx-primary) calc(l * 0.6263) calc(c * 0.6456) calc(h + 2.89));
   --hx-primary-6: oklch(from var(--hx-primary) calc(l * 0.5224) calc(c * 0.5503) calc(h + 5.1));
-  --hx-highlight: color-mix(in srgb, var(--hx-primary) 20%, white);
+  --hx-highlight: color-mix(in srgb, var(--hx-primary) 20%, var(--hx-background));
 
   /* ---- Background tones: lightness steps below the background ---- */
   --hx-surface: color-mix(in srgb, var(--hx-background) 98.5%, var(--hx-primary));  /* menus, prompts, tables, callouts */
@@ -537,11 +537,13 @@ body {
    4. INLINE
    ===================================================================== */
 
-/* Links: a light primary bar, zero height at rest, rises to fill the
-   word on hover. The underline comes from --link-decoration above. */
+/* Links: an accent underline, plus a light primary bar that is zero height
+   at rest and rises to fill the word on hover. The underline itself comes
+   from --link-decoration above. */
 .markdown-rendered :is(.internal-link, .external-link),
 .markdown-source-view.mod-cm6 :is(.cm-hmd-internal-link, .cm-link, .cm-url) .cm-underline {
   font-weight: var(--link-weight);
+  text-decoration-color: var(--hx-accent);
   background-image: linear-gradient(var(--hx-link-bar), var(--hx-link-bar));
   background-repeat: no-repeat;
   background-position: 0 100%;
@@ -556,12 +558,6 @@ body {
 .markdown-rendered :is(.internal-link, .external-link):hover,
 .markdown-source-view.mod-cm6 :is(.cm-hmd-internal-link, .cm-link, .cm-url) .cm-underline:hover {
   background-size: 100% 100%;
-}
-
-/* All links: accent underline. */
-.markdown-rendered :is(.internal-link, .external-link),
-.markdown-source-view.mod-cm6 :is(.cm-hmd-internal-link, .cm-link, .cm-url) .cm-underline {
-  text-decoration-color: var(--hx-accent);
 }
 
 /* Reading view keeps Obsidian's external-link icon as a second layer. */
