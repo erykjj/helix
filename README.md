@@ -15,7 +15,7 @@ A customizable Obsidian[^1] theme in sapphire blue and orange, with light and da
 - **Extra task states:** `- [/]` in progress, `- [-]` cancelled, `- [!]` important.
 
 <details>
-<summary>Screenshots…</summary>
+<summary><strong>Screenshots…</strong></summary><br>
 
 ![](res/2026-12-11_09-30-20.png)
 ![](res/2026-12-11_09-30-45.png)
