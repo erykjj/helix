@@ -626,8 +626,14 @@ kbd,
   box-shadow: inset 0 0 0 1px var(--hx-bg-30);
 }
 
-.multi-select-pill-content {
-  padding-inline: 0.45em;
+/* List-value pills (aliases, lists) have bare text in the content box and
+   no horizontal padding; tag pills wrap their text in a span, which already has it. */
+.metadata-property-value:is([data-property-type="aliases"], [data-property-type="multitext"]) .multi-select-pill-content {
+  padding-inline: 0.65em;
+}
+
+.metadata-property-value:is([data-property-type="aliases"], [data-property-type="multitext"]) .multi-select-pill-remove-button {
+  margin-inline-end: 0.45em;
 }
 
 /* Property pills: accent remove "x". */
