@@ -58,5 +58,6 @@ Dark-mode values live in the `body.theme-dark` block just below.
 Based in part on [*Vortex*](https://github.com/abhimangs/Obsidian-Vortex) by Abhiman Sundararajan.
 
 [![Static Badge](https://img.shields.io/badge/releases-orange?logo=rss&logoColor=orange&color=black)](https://github.com/erykjj/helix/releases.atom)
-____
+
+
 [^1]: Requires Obsidian 1.13 or later
