@@ -17,14 +17,10 @@ A customizable Obsidian theme in sapphire blue and orange, with light and dark m
 <details>
 <summary><strong>Screenshots…</strong></summary><br>
 
-![light1](res/1.png)
-![light2](res/2.png)
-![light3](res/3.png)
-![dark1](res/4.png)
-![dark2](res/5.png)
-![dark3](res/6.png)
-![dark_settings](res/7.png)
-![light_settings](res/8.png)
+![light1](res/1.png) ![dark1](res/6.png)
+![light2](res/2.png) ![dark2](res/5.png)
+![light3](res/3.png) ![dark3](res/4.png)
+![light_settings](res/8.png) ![dark_settings](res/7.png)
 </details>
 
 ## <img src="res/Helix.png" width=30> Install
