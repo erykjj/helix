@@ -4,7 +4,7 @@ A customizable Obsidian theme in sapphire blue and orange, with light and dark m
 
 ![Preview](res/Helix.gif)
 
-## <img src="res/Helix.png" width=35> Highlights
+## <img src="res/Helix.png" width=30> Highlights
 
 - **Three colors drive everything.** Set `--hx-primary`, `--hx-accent` and `--hx-background`; headings, greys, code, callouts and the rest derive from them.
 - **Sapphire headings.** H1 to H6 step in tone toward the text colour (darker in light mode, lighter in dark mode).
@@ -27,13 +27,13 @@ A customizable Obsidian theme in sapphire blue and orange, with light and dark m
 ![](res/2026-12-11_09-35-18.png)
 </details>
 
-## <img src="res/Helix.png" width=35> Install
+## <img src="res/Helix.png" width=30> Install
 
 1. Download [`theme.css`](https://github.com/erykjj/helix/releases/latest/download/theme.css) and [`manifest.json`](https://github.com/erykjj/helix/releases/latest/download/manifest.json).
 2. Put both in `<your vault>/.obsidian/themes/Helix/`.
 3. In Obsidian[^1]: **Settings → Appearance → Themes → Helix**.
 
-## <img src="res/Helix.png" width=35> Customise
+## <img src="res/Helix.png" width=30> Customise
 
 **With the [Style Settings](https://github.com/obsidian-community/obsidian-style-settings) plugin**: pick the three base colours separately for light and dark, or switch to a plain horizontal rule.
 
@@ -47,13 +47,13 @@ A customizable Obsidian theme in sapphire blue and orange, with light and dark m
 
 Dark-mode values live in the `body.theme-dark` block just below.
 
-## <img src="res/Helix.png" width=35> Notes
+## <img src="res/Helix.png" width=30> Notes
 
 - Obsidian's *Accent color* setting is ignored; the accent comes from `--hx-accent`.
 - *Settings → Appearance → Font* still overrides the primary and mono fonts.
 - The eight `--color-*-rgb` triplets can't be derived by CSS. If you change the primary or accent, update them by hand to match.
 
-## <img src="res/Helix.png" width=35> Credits
+## <img src="res/Helix.png" width=30> Credits
 
 Based in part on [*Vortex*](https://github.com/abhimangs/Obsidian-Vortex) by Abhiman Sundararajan.
 
