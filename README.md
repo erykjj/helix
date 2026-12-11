@@ -1,6 +1,6 @@
-# <img src="res/Helix.png" width=35> Helix
+# Helix
 
-A customizable Obsidian[^1] theme in sapphire blue and orange, with light and dark modes.
+<img src="res/Helix.png" width=35> A customizable Obsidian theme in sapphire blue and orange, with light and dark modes.
 
 ![Preview](res/Helix.gif)
 
@@ -31,7 +31,7 @@ A customizable Obsidian[^1] theme in sapphire blue and orange, with light and da
 
 1. Download [`theme.css`](https://github.com/erykjj/helix/releases/latest/download/theme.css) and [`manifest.json`](https://github.com/erykjj/helix/releases/latest/download/manifest.json).
 2. Put both in `<your vault>/.obsidian/themes/Helix/`.
-3. In Obsidian: **Settings → Appearance → Themes → Helix**.
+3. In Obsidian[^1]: **Settings → Appearance → Themes → Helix**.
 
 ## Customise
 
