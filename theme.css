@@ -626,14 +626,8 @@ kbd,
   box-shadow: inset 0 0 0 1px var(--hx-bg-30);
 }
 
-/* List-value pills have bare text in the content box and no horizontal
-   padding; tag pills wrap their text in a span, which already has it. */
-.multi-select-pill-content:not(:has(> span)) {
-  padding-inline: 0.65em;
-}
-
-.multi-select-pill:not(:has(> .multi-select-pill-content > span)) .multi-select-pill-remove-button {
-  margin-inline-end: 0.45em;
+.multi-select-pill-content {
+  padding-inline: 0.45em;
 }
 
 /* Property pills: accent remove "x". */
@@ -782,6 +776,7 @@ li[data-task="/"] > input:checked::after,
 li[data-task="/"] > p > input:checked::after {
   width: calc(var(--checkbox-size) / 2);
   background-color: var(--checkbox-color);
+  mask-image: none;
   -webkit-mask-image: none;
 }
 
@@ -812,6 +807,7 @@ li[data-task="-"] > p > input:checked::after {
   height: 2px;
   transform: translateY(-50%);
   background-color: var(--hx-bg-50);
+  mask-image: none;
   -webkit-mask-image: none;
 }
 
@@ -840,6 +836,7 @@ li[data-task="!"] > p > input:checked::after {
   font-size: calc(var(--checkbox-size) * 0.85);
   line-height: 1;
   color: var(--hx-red);
+  mask-image: none;
   -webkit-mask-image: none;
 }
 
