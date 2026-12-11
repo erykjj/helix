@@ -7,7 +7,7 @@ A customizable Obsidian theme in sapphire blue and orange, with light and dark m
 ## <img src="res/Helix.png" width=30> Highlights
 
 - **Three colors drive everything.** Set `--hx-primary`, `--hx-accent` and `--hx-background`; headings, greys, code, callouts and the rest derive from them.
-- **Sapphire headings.** H1 to H6 step in tone toward the text colour (darker in light mode, lighter in dark mode).
+- **Sapphire headings.** H1 to H6 step in tone toward the text color (darker in light mode, lighter in dark mode).
 - **Orange accent** for italics, link underlines, checkbox frames and the active-tab cap.
 - **Light and dark** follow Obsidian's *Base color scheme* (including *Adapt to system*).
 - **Three fonts.** Primary (*Inter* sans) for text, secondary (serif) for the Properties panel and file-type labels, mono (*Source Code Pro*) for code, frontmatter and the status bar.
@@ -31,7 +31,7 @@ A customizable Obsidian theme in sapphire blue and orange, with light and dark m
 
 ## <img src="res/Helix.png" width=30> Customise
 
-**With the [Style Settings](https://github.com/obsidian-community/obsidian-style-settings) plugin**: pick the three base colours separately for light and dark, or switch to a plain horizontal rule.
+**With the [Style Settings](https://github.com/obsidian-community/obsidian-style-settings) plugin**: pick the three base colors separately for light and dark, or switch to a plain horizontal rule.
 
 **Without it:** edit the variables at the top of `theme.css`, in the palette block:
 
