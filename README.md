@@ -1,10 +1,10 @@
 # Helix
 
-<img src="res/Helix.png" width=35> A customizable Obsidian theme in sapphire blue and orange, with light and dark modes.
+A customizable Obsidian theme in sapphire blue and orange, with light and dark modes.
 
 ![Preview](res/Helix.gif)
 
-## Highlights
+## <img src="res/Helix.png" width=35> Highlights
 
 - **Three colors drive everything.** Set `--hx-primary`, `--hx-accent` and `--hx-background`; headings, greys, code, callouts and the rest derive from them.
 - **Sapphire headings.** H1 to H6 step in tone toward the text colour (darker in light mode, lighter in dark mode).
@@ -27,13 +27,13 @@
 ![](res/2026-12-11_09-35-18.png)
 </details>
 
-## Install
+## <img src="res/Helix.png" width=35> Install
 
 1. Download [`theme.css`](https://github.com/erykjj/helix/releases/latest/download/theme.css) and [`manifest.json`](https://github.com/erykjj/helix/releases/latest/download/manifest.json).
 2. Put both in `<your vault>/.obsidian/themes/Helix/`.
 3. In Obsidian[^1]: **Settings → Appearance → Themes → Helix**.
 
-## Customise
+## <img src="res/Helix.png" width=35> Customise
 
 **With the [Style Settings](https://github.com/obsidian-community/obsidian-style-settings) plugin**: pick the three base colours separately for light and dark, or switch to a plain horizontal rule.
 
@@ -47,17 +47,16 @@
 
 Dark-mode values live in the `body.theme-dark` block just below.
 
-## Notes
+## <img src="res/Helix.png" width=35> Notes
 
 - Obsidian's *Accent color* setting is ignored; the accent comes from `--hx-accent`.
 - *Settings → Appearance → Font* still overrides the primary and mono fonts.
 - The eight `--color-*-rgb` triplets can't be derived by CSS. If you change the primary or accent, update them by hand to match.
 
-## Credits
+## <img src="res/Helix.png" width=35> Credits
 
 Based in part on [*Vortex*](https://github.com/abhimangs/Obsidian-Vortex) by Abhiman Sundararajan.
 
 [![Static Badge](https://img.shields.io/badge/releases-orange?logo=rss&logoColor=orange&color=black)](https://github.com/erykjj/helix/releases.atom)
-
 
 [^1]: Requires Obsidian 1.13 or later
