@@ -912,6 +912,14 @@ body:not(.is-phone) :is(.vertical-tab-nav-item, .horizontal-tab-nav-item).is-act
   color: inherit;
 }
 
+/* Inline rename field (new file or folder): normal text colour. The
+   selected-item colour is meant for text on the blue row, which a field
+   being edited doesn't have. */
+.nav-folder-title-content:focus,
+.nav-file-title-content:focus {
+  color: var(--text-normal);
+}
+
 /* Icons on a selected item take the item's text colour instead of the
    grey icon colour. */
 body:not(.is-phone) :is(.vertical-tab-nav-item, .horizontal-tab-nav-item).is-active :is(.vertical-tab-nav-item-icon, .vertical-tab-nav-item-chevron, .svg-icon),
