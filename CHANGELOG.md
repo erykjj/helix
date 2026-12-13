@@ -11,6 +11,16 @@
 ### Removed
 
 ____
+## [1.0.4] - 2026-12-13
+### Changed
+
+- Small fixes
+
+## [1.0.43 - 2026-12-11
+### Changed
+
+- Small tweaks
+
 ## [1.0.2] - 2026-12-11
 ### Changed
 
@@ -22,5 +32,7 @@ ____
 
 ____
 [Unreleased]: https://github.com/erykjj/Helix
+[1.0.4]:https://github.com/erykjj/Helix/releases/tag/1.0.4
+[1.0.3]:https://github.com/erykjj/Helix/releases/tag/1.0.3
 [1.0.2]:https://github.com/erykjj/Helix/releases/tag/1.0.2
 [1.0.1]:https://github.com/erykjj/Helix/releases/tag/1.0.1
