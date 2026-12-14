@@ -687,7 +687,7 @@ kbd,
   position: absolute;
   top: 0;
   left: 50%;
-  transform: translate(-50%, calc(-50% - 1pt)) scaleX(1.6);
+  transform: translate(-50%, calc(-50%)) scaleX(1.6);
   padding: 0 0.35em;
   line-height: 1;
   color: var(--hr-color);
