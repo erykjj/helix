@@ -69,6 +69,7 @@ body {
   /* ---- Background tones: lightness steps below the background ---- */
   --hx-surface: color-mix(in srgb, var(--hx-background) 98.5%, var(--hx-primary));  /* menus, prompts, tables, callouts */
   --hx-code-bg: var(--hx-surface);  /* code wells; change to decouple from surfaces */
+  --hx-chrome: var(--hx-bg-10);  /* ribbon, title and tab bars, Settings window: one tone off the page */
   --hx-bg-10: oklch(from var(--hx-background) calc(l - 0.03) c h);
   --hx-bg-20: oklch(from var(--hx-background) calc(l - 0.0602) c h);
   --hx-bg-25: oklch(from var(--hx-background) calc(l - 0.0723) c h);
@@ -271,7 +272,7 @@ body.theme-dark .metadata-property-key-input {
      than shades. */
   --background-primary: var(--color-base-00);
   --background-primary-alt: var(--color-base-05);
-  --background-secondary: var(--color-base-00);
+  --background-secondary: var(--hx-chrome);
   --background-secondary-alt: var(--color-base-05);
   --background-modifier-hover: color-mix(in oklch, var(--color-base-100) 7%, transparent);
   --background-modifier-active-hover: color-mix(in oklch, var(--interactive-accent) 14%, transparent);
@@ -303,14 +304,14 @@ body.theme-dark .metadata-property-key-input {
   --pdf-thumbnail-shadow: 0 0 0 1px var(--background-modifier-border);
 
   /* Workspace chrome sits on the same plane as the page. */
-  --titlebar-background: var(--background-primary);
-  --titlebar-background-focused: var(--background-primary);
+  --titlebar-background: var(--hx-chrome);
+  --titlebar-background-focused: var(--hx-chrome);
   --titlebar-border-color: var(--background-modifier-border);
-  --ribbon-background: var(--background-primary);
-  --ribbon-background-collapsed: var(--background-primary);
-  --tab-container-background: var(--background-primary);
+  --ribbon-background: var(--hx-chrome);
+  --ribbon-background-collapsed: var(--hx-chrome);
+  --tab-container-background: var(--hx-chrome);
   --tab-background-active: var(--background-primary);
-  --status-bar-background: var(--background-primary);
+  --status-bar-background: var(--hx-chrome);
   --file-header-background: var(--background-primary);
   --file-header-background-focused: var(--background-primary);
   --mobile-sidebar-background: var(--background-primary);
@@ -846,6 +847,12 @@ li[data-task="!"] > p > input:checked::after {
 /* =====================================================================
    6. CHROME
    ===================================================================== */
+
+/* Settings is its own window, so there's no dialog box or dim layer.
+   Give the whole window the chrome tone: everything inside reads these two. */
+body.is-popout-modal {
+  --background-primary: var(--hx-chrome);
+}
 
 /* Active tab: an accent cap along the top edge, in every tab group.
    (The header's own ::before/::after draw the curved tab feet, so the
