@@ -11,6 +11,11 @@
 ### Removed
 
 ____
+## [1.1.0] - 2026-12-
+### Changed
+
+- Different tone for bars, etc.
+
 ## [1.0.4] - 2026-12-13
 ### Changed
 
