@@ -14,7 +14,7 @@ ____
 ## [1.1.0] - 2026-12-14
 ### Changed
 
-- Different tone for bars, etc.
+- Different tone for ribbon, title and tab bars, Settings window, etc.
 
 ## [1.0.4] - 2026-12-13
 ### Changed
