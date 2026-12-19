@@ -1,6 +1,6 @@
 /* =====================================================================
  *
- *                          H E L I X  ·  v1.0
+ *                          H E L I X  ·  v1.1
  *     Copyright (c) 2026 Eryk J.        SPDX-License-Identifier: MIT
  *     Based in part on Vortex v2.1 by Abhiman Sundararajan (MIT)
  *     (https://github.com/abhimangs/Obsidian-Vortex).
@@ -70,6 +70,7 @@ body {
   --hx-surface: color-mix(in srgb, var(--hx-background) 98.5%, var(--hx-primary));  /* menus, prompts, tables, callouts */
   --hx-code-bg: var(--hx-surface);  /* code wells; change to decouple from surfaces */
   --hx-chrome: var(--hx-bg-10);  /* ribbon, title and tab bars, Settings window: one tone off the page */
+  --hx-panel: color-mix(in oklch, var(--hx-background) 75%, var(--hx-chrome));  /* side panels: halfway between page and chrome */
   --hx-bg-10: oklch(from var(--hx-background) calc(l - 0.03) c h);
   --hx-bg-20: oklch(from var(--hx-background) calc(l - 0.0602) c h);
   --hx-bg-25: oklch(from var(--hx-background) calc(l - 0.0723) c h);
@@ -272,7 +273,7 @@ body.theme-dark .metadata-property-key-input {
      than shades. */
   --background-primary: var(--color-base-00);
   --background-primary-alt: var(--color-base-05);
-  --background-secondary: var(--hx-chrome);
+  --background-secondary: var(--hx-panel);
   --background-secondary-alt: var(--color-base-05);
   --background-modifier-hover: color-mix(in oklch, var(--color-base-100) 7%, transparent);
   --background-modifier-active-hover: color-mix(in oklch, var(--interactive-accent) 14%, transparent);
