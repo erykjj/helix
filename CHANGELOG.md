@@ -11,6 +11,11 @@
 ### Removed
 
 ____
+## [1.1.1] - 2026-12-19
+### Changed
+
+- Adjusted pannel background
+
 ## [1.1.0] - 2026-12-14
 ### Changed
 
@@ -37,6 +42,7 @@ ____
 
 ____
 [Unreleased]: https://github.com/erykjj/Helix
+[1.1.1]:https://github.com/erykjj/Helix/releases/tag/1.1.1
 [1.1.0]:https://github.com/erykjj/Helix/releases/tag/1.1.0
 [1.0.4]:https://github.com/erykjj/Helix/releases/tag/1.0.4
 [1.0.3]:https://github.com/erykjj/Helix/releases/tag/1.0.3
