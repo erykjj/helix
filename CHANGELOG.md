@@ -11,6 +11,11 @@
 ### Removed
 
 ____
+## [1.1.2] - 2026-12-19
+### Changed
+
+- Adjusted Settings window background
+
 ## [1.1.1] - 2026-12-19
 ### Changed
 
@@ -42,6 +47,7 @@ ____
 
 ____
 [Unreleased]: https://github.com/erykjj/Helix
+[1.1.2]:https://github.com/erykjj/Helix/releases/tag/1.1.2
 [1.1.1]:https://github.com/erykjj/Helix/releases/tag/1.1.1
 [1.1.0]:https://github.com/erykjj/Helix/releases/tag/1.1.0
 [1.0.4]:https://github.com/erykjj/Helix/releases/tag/1.0.4
