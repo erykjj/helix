@@ -849,10 +849,14 @@ li[data-task="!"] > p > input:checked::after {
    6. CHROME
    ===================================================================== */
 
-/* Settings is its own window, so there's no dialog box or dim layer.
-   Give the whole window the chrome tone: everything inside reads these two. */
+/* Settings window: its own tones, independent of the main window. */
 body.is-popout-modal {
-  --background-primary: var(--hx-chrome);
+  --hx-settings: var(--hx-panel);       /* window background */
+  --hx-settings-bar: var(--hx-chrome);  /* its title bar */
+  --background-primary: var(--hx-settings);
+  --background-secondary: var(--hx-settings);
+  --titlebar-background: var(--hx-settings-bar);
+  --titlebar-background-focused: var(--hx-settings-bar);
 }
 
 /* Active tab: an accent cap along the top edge, in every tab group.
